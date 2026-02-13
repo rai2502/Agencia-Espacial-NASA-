@@ -1,0 +1,118 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: radial-gradient(circle at bottom, #020111 0%, #000000 80%);
+  overflow: hidden;
+  color: white;
+  text-align: center;
+}
+
+/* 🌌 Fundo Estrelado Animado */
+.space {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png");
+  animation: starsMove 100s linear infinite;
+  z-index: 0;
+}
+
+@keyframes starsMove {
+  from { background-position: 0 0; }
+  to { background-position: 10000px 10000px; }
+}
+
+/* 🔥 404 Neon */
+.error {
+  position: relative;
+  font-size: 10rem;
+  margin-top: 80px;
+  color: #00d4ff;
+  text-shadow: 0 0 20px #00d4ff,
+               0 0 40px #00d4ff,
+               0 0 60px #00d4ff;
+  animation: pulse 2s infinite alternate;
+  z-index: 2;
+}
+
+@keyframes pulse {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+.subtitle {
+  margin-top: 10px;
+  color: #aaa;
+  z-index: 2;
+  position: relative;
+}
+
+/* 🪐 Planeta Realista */
+.planet {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  bottom: -100px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: radial-gradient(circle at 30% 30%, #ff7b00, #8b0000 60%, #2a0000);
+  box-shadow: 
+    inset -40px -40px 60px rgba(0,0,0,0.7),
+    0 0 80px rgba(255,120,0,0.5);
+}
+
+/* 🚀 Foguete */
+.rocket {
+  position: absolute;
+  font-size: 3rem;
+  left: -100px;
+  top: 40%;
+  animation: fly 12s linear infinite;
+}
+
+@keyframes fly {
+  0% { left: -100px; transform: rotate(20deg); }
+  50% { transform: rotate(0deg); }
+  100% { left: 110%; transform: rotate(-20deg); }
+}
+
+/* 👨‍🚀 Astronauta flutuando */
+.astronaut {
+  position: absolute;
+  font-size: 3rem;
+  right: 20%;
+  top: 30%;
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-25px); }
+}
+
+/* 🔘 Botão */
+.btn {
+  position: absolute;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 12px 30px;
+  border: 2px solid #00d4ff;
+  border-radius: 30px;
+  color: #00d4ff;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00d4ff;
+  color: black;
+  box-shadow: 0 0 20px #00d4ff;
+}
